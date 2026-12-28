@@ -50,10 +50,15 @@
   .flow{
     font-family:'HelveticaNeueLocal', 'Helvetica Neue', Helvetica, Arial, sans-serif;
     font-weight:700;
-    font-size: clamp(30px, 5.4vw, 70px);
+    font-size: clamp(16px, 4.8vw, 70px);
     line-height: 1.3;
     letter-spacing: -0.06em;
+    /* pull the paragraph up onto the name's line (same value as line-height) */
+    margin-top: -1.3em;
   }
+  /* invisible copy of the name: reserves its space at the start of the paragraph */
+  .name-space{ visibility:hidden; }
+  .nowrap{ white-space:nowrap; }
 
   .name-sticky{
     display:flex;
@@ -68,7 +73,7 @@
     color: var(--ink);
     font-family:'HelveticaNeueLocal', 'Helvetica Neue', Helvetica, Arial, sans-serif;
     font-weight:700;
-    font-size: clamp(30px, 5.4vw, 70px);
+    font-size: clamp(16px, 4.8vw, 70px);
     line-height: 1.3;
     letter-spacing: -0.06em;
   }
@@ -231,7 +236,7 @@
     <!-- HERO -->
     <div class="hero">
       <div class="flow">
-        is currently studying advertising
+        <span class="nowrap"><span class="name-space" aria-hidden="true">Shane&nbsp;Paul&nbsp;Alimboyao</span> is currently</span> studying advertising
         and public relations
         at the Polytechnic University of the Philippines
         in Manila. His work spans graphic &amp; motion design, video editing, digital art, and web &amp; UI/UX design.
