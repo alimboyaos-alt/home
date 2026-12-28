@@ -219,6 +219,12 @@
     .grid{ grid-template-columns: repeat(2, 1fr); }
     .name-sticky{ top: 1rem; margin-top: 1rem; }
   }
+  /* phones: name on its own line, original text size */
+  @media (max-width: 600px){
+    .name-sticky, .flow{ font-size:30px; }
+    .flow{ margin-top:0; }
+    .name-space{ display:none; }
+  }
   @media (max-width: 520px){
     .grid{ grid-template-columns: 1fr; }
   }
